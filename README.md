@@ -4,9 +4,6 @@
 
 # 🗡️ Maceraya Çağrı (The Call to Adventure)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Mağaraya girmekten korktuğun yer, aradığın hazineyi saklar."* — Joseph Campbell
 
 **Maceraya Çağrı**, Joseph Campbell'ın kült eseri *Kahramanın Sonsuz Yolculuğu'nda (The Hero with a Thousand Faces)* ortaya koyduğu **"Monomit" (Tek Mit)** kavramını derinlemesine inceleyen, analiz eden ve modern hikaye anlatıcıları için pratik bir başvuru kaynağına dönüştüren kapsamlı bir açık kaynak deposudur.
